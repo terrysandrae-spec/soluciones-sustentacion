@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta property="og:title" content="💼 Catálogo Interactivo: Preparación para tu Sustentación" />
+<meta property="og:description" content="Asegura una sustentación exitosa" />
+<meta property="og:image" content="https://soluciones.sustentacionexitosa.com/portada.png" />
+<meta property="og:url" content="https://soluciones.sustentacionexitosa.com" />
+<meta property="og:type" content="website" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Así podemos apoyarte en tu preparación - SESE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sese: {
+                            blue: '#0d3857',
+                            teal: '#1ea2ad',
+                            mint: '#2de8d1',
+                            mustard: '#fcae00'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        script: ['Caveat', 'cursive']
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 25px -5px rgba(13, 56, 87, 0.1), 0 8px 10px -6px rgba(13, 56, 87, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in { animation: fadeIn 0.4s ease-out forwards; }
+        .slide-up { animation: slideUp 0.5s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        
+        /* Animaciones para las burbujas decorativas de la portada */
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+        .animate-blob { animation: blob 7s infinite; }
+        .animation-delay-2000 { animation-delay: 2s; }
+
+        /* Ocultar scrollbar para un look más app */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        
+        .bg-gradient-sese {
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+        }
+    </style>
+</head>
+<body class="bg-gradient-sese min-h-screen text-slate-800 antialiased selection:bg-sese-teal selection:text-white">
+
+    <div id="app-container" class="max-w-md mx-auto p-4 md:p-6 pb-24 relative min-h-screen flex flex-col">
+        
+        <!-- PANTALLA 1: INICIO -->
+        <div id="screen-home" class="fade-in flex-1 flex flex-col justify-center relative">
+            <!-- Decoraciones de fondo flotantes -->
+            <div class="absolute top-0 left-0 w-32 h-32 bg-sese-mint/40 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob"></div>
+            <div class="absolute top-0 right-0 w-32 h-32 bg-sese-mustard/30 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob animation-delay-2000"></div>
+
+            <div class="text-center mb-6 relative z-10">
+                <span class="inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-white text-sese-teal font-bold text-sm mb-4 tracking-wide uppercase shadow-sm border border-sese-teal/20">
+                    <span class="text-sese-mustard">✨</span> Método SESE®
+                </span>
+                <h1 class="text-3xl md:text-4xl font-extrabold text-sese-blue leading-tight mb-3">
+                    Así podemos apoyarte en tu preparación
+                </h1>
+                <p class="text-slate-500 text-sm md:text-base px-2">Elige el camino correcto para asegurar una sustentación exitosa.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-soft border-t-4 border-sese-teal relative z-10 slide-up overflow-hidden">
+                <!-- Comilla decorativa -->
+                <div class="absolute -top-2 left-4 text-sese-mint/20 text-7xl font-serif leading-none">"</div>
+
+                <p class="font-script text-2xl md:text-3xl text-sese-blue leading-relaxed text-center mb-6 relative z-10 mt-4">
+                    Qué gusto saber que ya estás en la etapa de sustentación, porque llegar hasta aquí ya es un gran logro.
+                </p>
+
+                <div class="bg-slate-50 rounded-2xl p-5 mb-6 border border-slate-100">
+                    <p class="text-slate-600 text-center text-sm leading-relaxed mb-5">
+                        Y ahora viene una etapa muy importante: <strong>prepararte para presentar con tranquilidad y responder con seguridad.</strong>
+                    </p>
+
+                    <!-- Esquema visual amigable de problemas -->
+                    <p class="text-xs text-center text-slate-400 uppercase tracking-wider font-bold mb-3">¿Qué aspecto necesitas fortalecer?</p>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="bg-white p-3 rounded-xl shadow-sm border border-sese-teal/10 flex flex-col items-center text-center gap-1 hover:border-sese-teal transition-colors">
+                            <span class="text-2xl">🎤</span>
+                            <span class="text-xs font-bold text-sese-blue">Preguntas del jurado</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl shadow-sm border border-sese-mustard/20 flex flex-col items-center text-center gap-1 hover:border-sese-mustard transition-colors">
+                            <span class="text-2xl">🗣️</span>
+                            <span class="text-xs font-bold text-sese-blue">Saber qué decir</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl shadow-sm border border-sese-mint/30 flex flex-col items-center text-center gap-1 hover:border-sese-mint transition-colors">
+                            <span class="text-2xl">📊</span>
+                            <span class="text-xs font-bold text-sese-blue">Diapositivas</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-200 flex flex-col items-center text-center gap-1 hover:border-slate-400 transition-colors">
+                            <span class="text-2xl">😌</span>
+                            <span class="text-xs font-bold text-sese-blue">Manejo de nervios</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="font-bold text-sese-teal text-center mb-6 text-sm md:text-base">
+                    Te invito a revisar las opciones y luego me cuentas tu caso para orientarte. 👇
+                </p>
+                
+                <button onclick="showScreen('menu')" class="w-full bg-sese-mustard hover:bg-yellow-500 text-sese-blue font-extrabold py-4 px-6 rounded-2xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex justify-center items-center gap-2">
+                    Ver opciones de preparación
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- PANTALLA 2: MENÚ DE OPCIONES -->
+        <div id="screen-menu" class="hidden fade-in pb-10">
+            <!-- Header con Sello Eureka -->
+            <div class="flex justify-between items-center mb-6">
+                <button onclick="showScreen('home')" class="flex items-center text-slate-500 hover:text-sese-blue transition font-semibold">
+                    <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Volver al inicio
+                </button>
+                <div class="bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm border border-sese-teal/20 text-xs font-bold text-sese-blue flex items-center gap-1.5">
+                    <span class="text-sese-teal">✨</span> Eureka - Tesis con Sandra
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h2 class="text-2xl font-extrabold text-sese-blue">¿Qué aspecto te gustaría fortalecer?</h2>
+                <p class="text-slate-600 mt-2">Selecciona la opción con la que más te identifiques para ver los recursos disponibles.</p>
+            </div>
+
+            <div class="space-y-4" id="options-list">
+                <!-- Generado dinámicamente -->
+            </div>
+
+            <!-- Nuevo Lead Magnet (Test) Destacado VIP -->
+            <a href="https://testpreguntas.sustentacionexitosa.com" target="_blank" class="mt-8 block bg-gradient-to-br from-sese-blue to-[#0a2a42] p-6 rounded-2xl shadow-xl transform hover:-translate-y-1 transition-all duration-300 border-2 border-sese-mustard relative overflow-hidden group">
+                <!-- Efectos de luz de fondo -->
+                <div class="absolute -right-10 -top-10 w-40 h-40 bg-sese-teal/20 rounded-full blur-3xl group-hover:bg-sese-teal/40 transition duration-700"></div>
+                <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-sese-mustard/10 rounded-full blur-3xl group-hover:bg-sese-mustard/30 transition duration-700"></div>
+                
+                <div class="flex items-start gap-4 relative z-10">
+                    <div class="text-4xl mt-1 group-hover:animate-bounce">⏱️</div>
+                    <div>
+                        <div class="inline-block px-2.5 py-1 bg-sese-mustard/20 text-sese-mustard text-[10px] font-extrabold rounded-lg mb-3 uppercase tracking-wider border border-sese-mustard/30 shadow-sm">
+                            Diagnóstico Gratuito
+                        </div>
+                        <h3 class="text-white font-extrabold text-lg leading-tight mb-2">¿Quieres saber qué tan preparado estás para las preguntas del jurado?</h3>
+                        <p class="text-sese-mint text-sm font-semibold mb-5">Haz este test en menos de 3 minutos y descúbrelo.</p>
+                        <div class="inline-flex items-center text-sm font-extrabold bg-sese-mustard text-sese-blue px-5 py-2.5 rounded-xl shadow-md hover:bg-yellow-400 hover:shadow-lg transition-all transform group-hover:scale-105">
+                            Hacer el test ahora 
+                            <svg class="w-4 h-4 ml-1.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            
+            <div class="mt-8 bg-sese-blue text-white rounded-2xl p-6 shadow-soft text-center">
+                <p class="font-script text-2xl mb-2">Porque una sustentación exitosa...</p>
+                <p class="text-sm text-white/90">No depende únicamente de conocer tu investigación; también depende de cómo la presentas, cómo respondes y cómo gestionas los nervios.</p>
+            </div>
+        </div>
+
+        <!-- PANTALLA 3: DETALLE DE OPCIÓN -->
+        <div id="screen-detail" class="hidden fade-in">
+            <!-- Header con Sello Eureka -->
+            <div class="flex justify-between items-center mb-6">
+                <button onclick="showScreen('menu')" class="flex items-center text-slate-500 hover:text-sese-blue transition font-semibold">
+                    <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Ver otras opciones
+                </button>
+                <div class="bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm border border-sese-teal/20 text-xs font-bold text-sese-blue flex items-center gap-1.5">
+                    <span class="text-sese-teal">✨</span> Eureka - Tesis con Sandra
+                </div>
+            </div>
+
+            <div id="detail-content" class="slide-up">
+                <!-- Generado dinámicamente -->
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // --- BASE DE DATOS DE CONTENIDO ---
+        const catalogData = [
+            {
+                id: 1,
+                emoji: "🎤",
+                title: "Quiero sentirme preparado para responder las preguntas del jurado.",
+                shortTitle: "Preguntas del jurado",
+                desc: "Si tu mayor preocupación es responder con seguridad durante la ronda de preguntas.",
+                color: "border-sese-teal",
+                bgHover: "hover:bg-teal-50",
+                whatsappText: "Hola Sandra, me interesa la opción 1: Preparación para las preguntas del jurado.",
+                content: `
+                    <div class="mb-6">
+                        <h4 class="font-bold text-sese-blue text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-blue text-white p-1.5 rounded-lg">👨‍🏫</span> Servicio Personalizado SESE®
+                        </h4>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 ml-2">
+                            <p class="font-bold text-slate-800 mb-1">✅ Balotario personalizado</p>
+                            <p class="text-sm text-slate-600">Recibe <strong>15 preguntas con sus respuestas</strong>, elaboradas tomando como base tu propia investigación (en formato Word o PDF), para que practiques escenarios muy similares a los que podrías enfrentar durante la sustentación.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sese-teal text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-teal text-white p-1.5 rounded-lg">📚</span> Guías Prácticas SESE® (pdf)
+                        </h4>
+                        <div class="space-y-3 ml-2">
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ 100 Preguntas Populares en la Sustentación</p>
+                                <p class="text-sm text-slate-600">Familiarízate con las preguntas que con mayor frecuencia suelen realizar los jurados. Además, cada una incluye una estructura de respuesta para que puedas adaptarla a tu investigación.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Qué hacer y decir si no sabes la respuesta en tu sustentación</p>
+                                <p class="text-sm text-slate-600">Descubre estrategias y frases inteligentes para evitar quedarte en blanco y responder con mayor seguridad ante una pregunta inesperada.</p>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 2,
+                emoji: "🗣️",
+                title: "Quiero saber qué decir durante mi sustentación.",
+                shortTitle: "Qué decir en la presentación",
+                desc: "Si comprendes tu investigación, pero no sabes exactamente cómo presentarla ante el jurado.",
+                color: "border-sese-mustard",
+                bgHover: "hover:bg-yellow-50",
+                whatsappText: "Hola Sandra, me interesa la opción 2: Saber qué decir durante mi sustentación.",
+                content: `
+                    <div class="mb-6">
+                        <h4 class="font-bold text-sese-blue text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-blue text-white p-1.5 rounded-lg">👨‍🏫</span> Servicio Personalizado SESE®
+                        </h4>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 ml-2">
+                            <p class="font-bold text-slate-800 mb-1">✅ Sesión personalizada de preparación</p>
+                            <p class="text-sm text-slate-600">Aprende <strong>qué decir en cada etapa de tu presentation</strong>, desde el saludo inicial hasta el cierre, de acuerdo con tus propias diapositivas. La sesión dura <strong>60 minutos vía Zoom</strong> y está a cargo de un consultor especializado de nuestro equipo.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sese-teal text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-teal text-white p-1.5 rounded-lg">📚</span> Guías Prácticas SESE® (pdf)
+                        </h4>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 ml-2">
+                            <p class="font-bold text-slate-800 mb-1">✅ Qué Decir en tu Sustentación: Modelos</p>
+                            <p class="text-sm text-slate-600">Te brinda la <strong>estructura de guion para tu presentación</strong> ante el jurado, la cual podrás adaptar fácilmente a tu propia investigación.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 3,
+                emoji: "📊",
+                title: "Quiero que mis diapositivas me ayuden a realizar una mejor presentación.",
+                shortTitle: "Diapositivas",
+                desc: "Si deseas una presentación clara, profesional y alineada con tu investigación.",
+                color: "border-sese-mint",
+                bgHover: "hover:bg-emerald-50",
+                whatsappText: "Hola Sandra, me interesa la opción 3: Ayuda con mis diapositivas.",
+                content: `
+                    <div class="mb-6">
+                        <h4 class="font-bold text-sese-blue text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-blue text-white p-1.5 rounded-lg">👨‍🏫</span> Servicio Personalizado SESE®
+                        </h4>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 ml-2">
+                            <p class="font-bold text-slate-800 mb-1">✅ Elaboración de diapositivas</p>
+                            <p class="text-sm text-slate-600">Diseñamos tu presentación en <strong>PowerPoint (PPT)</strong>, tomando como base tu propia investigación, para que presentes con mayor claridad, seguridad y profesionalismo ante el jurado.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 4,
+                emoji: "😌",
+                title: "Quiero controlar los nervios y sentirme más seguro.",
+                shortTitle: "Manejo de nervios",
+                desc: "Si los nervios, el estrés o la ansiedad te impiden sentirte tranquilo antes o durante tu sustentación.",
+                color: "border-slate-400",
+                bgHover: "hover:bg-slate-100",
+                whatsappText: "Hola Sandra, me interesa la opción 4: Cómo controlar los nervios y sentirme seguro.",
+                content: `
+                    <div>
+                        <h4 class="font-bold text-sese-teal text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-teal text-white p-1.5 rounded-lg">📚</span> Guías Prácticas SESE® (pdf)
+                        </h4>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 ml-2">
+                            <p class="font-bold text-slate-800 mb-1">✅ Cómo Liberarse del Estrés y la Ansiedad</p>
+                            <p class="text-sm text-slate-600">Aprende estrategias prácticas para controlar los nervios antes y durante tu sustentación, y disfrutar este momento con mayor confianza.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 5,
+                emoji: "🚀",
+                title: "Quiero prepararme de forma integral para mi sustentación.",
+                shortTitle: "Preparación Integral",
+                desc: "Si deseas fortalecer todos los aspectos y llegar con mayor seguridad y confianza.",
+                color: "border-sese-blue",
+                bgHover: "hover:bg-blue-50",
+                whatsappText: "Hola Sandra, me interesa la opción 5: Preparación Integral para mi sustentación.",
+                content: `
+                    <div class="bg-sese-blue/5 p-4 rounded-2xl mb-6 border border-sese-blue/10">
+                        <p class="text-sm text-slate-700">La <strong>Preparación Integral SESE®</strong> reúne los principales recursos de nuestro método para ayudarte de manera completa. Incluye:</p>
+                    </div>
+                    <div class="mb-6">
+                        <h4 class="font-bold text-sese-blue text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-blue text-white p-1.5 rounded-lg">👨‍🏫</span> Servicio Personalizado SESE®
+                        </h4>
+                        <div class="space-y-3 ml-2">
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Sesión personalizada de preparación</p>
+                                <p class="text-sm text-slate-600">Aprende <strong>qué decir en cada etapa de tu presentación</strong>, desde el saludo inicial hasta el cierre, de acuerdo con tus propias diapositivas. La sesión dura <strong>60 minutos vía Zoom</strong> y está a cargo de un consultor especializado de nuestro equipo.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Balotario personalizado</p>
+                                <p class="text-sm text-slate-600">Recibe <strong>15 preguntas con sus respuestas</strong>, elaboradas tomando como base tu propia investigación (en formato Word o PDF), para que practiques escenarios muy similares a los que podrías enfrentar durante la sustentación.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Elaboración de diapositivas</p>
+                                <p class="text-sm text-slate-600">Diseñamos tu presentación en <strong>PowerPoint (PPT)</strong>, tomando como base tu propia investigación, para que presentes con mayor claridad, seguridad y profesionalismo ante el jurado.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sese-teal text-lg flex items-center gap-2 mb-3">
+                            <span class="bg-sese-teal text-white p-1.5 rounded-lg">📚</span> Guías Prácticas SESE® (pdf)
+                        </h4>
+                        <div class="space-y-3 ml-2">
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ 100 Preguntas Populares en la Sustentación</p>
+                                <p class="text-sm text-slate-600">Familiarízate con las preguntas que con mayor frecuencia suelen realizar los jurados. Además, cada una incluye una estructura de respuesta para que puedas adaptarla a tu investigación.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Qué hacer y decir si no sabes la respuesta en tu sustentación</p>
+                                <p class="text-sm text-slate-600">Descubre estrategias y frases inteligentes para evitar quedarte en blanco y responder con mayor seguridad ante una pregunta inesperada.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Qué Decir en tu Sustentación: Modelos</p>
+                                <p class="text-sm text-slate-600">Te brinda la <strong>estructura de guion para tu presentación</strong> ante el jurado, la cual podrás adaptar fácilmente a tu propia investigación.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+                                <p class="font-bold text-slate-800 mb-1">✅ Cómo Liberarse del Estrés y la Ansiedad</p>
+                                <p class="text-sm text-slate-600">Aprende estrategias prácticas para controlar los nervios antes y durante tu sustentación, y disfrutar este momento con mayor confianza.</p>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 6,
+                emoji: "🧩",
+                title: "Quiero más de una opción.",
+                shortTitle: "Combinar opciones",
+                desc: "Si deseas armar un paquete personalizado combinando 2 o hasta 3 servicios.",
+                color: "border-indigo-400",
+                bgHover: "hover:bg-indigo-50",
+                whatsappText: "Hola Sandra, me gustaría combinar algunas opciones de preparación para mi sustentación.",
+                content: `
+                    <div class="mb-6">
+                        <p class="text-slate-600 mb-4">Puedes armar tu propia preparación combinando los recursos que necesites. Estas son algunas de las combinaciones más frecuentes que eligen nuestros tesistas:</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-sese-teal/30 ml-2">
+                            <p class="font-bold text-sese-blue mb-1">🎤 + 🗣️ Preguntas + Qué decir</p>
+                            <p class="text-sm text-slate-600">"Quiero prepararme para las preguntas y saber qué decir en mi sustentación."</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-sese-mustard/30 ml-2">
+                            <p class="font-bold text-sese-blue mb-1">🗣️ + 📊 Qué decir + Diapositivas</p>
+                            <p class="text-sm text-slate-600">"Quiero estructurar mi guion de inicio a fin y tener diapositivas de alto impacto."</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-300 ml-2">
+                            <p class="font-bold text-sese-blue mb-1">🎤 + 😌 Preguntas + Manejo de nervios</p>
+                            <p class="text-sm text-slate-600">"Quiero dominar las preguntas del jurado y controlar mi ansiedad durante la exposición."</p>
+                        </div>
+                        <div class="bg-sese-blue/5 p-4 rounded-2xl shadow-sm border border-sese-blue/10 ml-2 mt-4">
+                            <p class="font-bold text-sese-blue mb-1">💡 ¿Tienes otra combinación en mente?</p>
+                            <p class="text-sm text-slate-600">Puedes elegir la combinación que mejor se adapte a ti. Escríbeme y armaremos tu paquete perfecto.</p>
+                        </div>
+                    </div>
+                `
+            }
+        ];
+
+        // --- LÓGICA DE LA INTERFAZ ---
+
+        // Renderizar el menú
+        const optionsList = document.getElementById('options-list');
+        catalogData.forEach(item => {
+            const card = document.createElement('button');
+            card.className = `w-full text-left bg-white p-5 rounded-2xl shadow-soft border-l-4 ${item.color} ${item.bgHover} transition-all duration-200 transform hover:-translate-y-1 mb-4 flex gap-4 items-start`;
+            card.onclick = () => openDetail(item.id);
+            card.innerHTML = `
+                <div class="text-3xl shrink-0">${item.emoji}</div>
+                <div>
+                    <h3 class="font-bold text-slate-800 text-lg leading-tight mb-1">${item.title}</h3>
+                    <p class="text-sm text-slate-500 leading-snug">${item.desc}</p>
+                </div>
+            `;
+            optionsList.appendChild(card);
+        });
+
+        // Navegación entre pantallas
+        function showScreen(screenId) {
+            document.getElementById('screen-home').classList.add('hidden');
+            document.getElementById('screen-menu').classList.add('hidden');
+            document.getElementById('screen-detail').classList.add('hidden');
+            
+            document.getElementById(`screen-${screenId}`).classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        // Abrir detalle de una opción
+        function openDetail(id) {
+            const item = catalogData.find(x => x.id === id);
+            const container = document.getElementById('detail-content');
+            
+            // Enlace directo de WhatsApp proporcionado por el usuario (Por defecto)
+            let whatsappLink = "https://wa.link/bjcplq";
+            
+            // Enlace exclusivo para la Opción 1 (Preguntas del jurado)
+            if (id === 1) {
+                whatsappLink = "https://wa.link/s5vaky";
+            } 
+            // Enlace exclusivo para la Opción 2 (Saber qué decir)
+            else if (id === 2) {
+                whatsappLink = "https://wa.link/lvfidt";
+            }
+            // Enlace exclusivo para la Opción 3 (Diapositivas)
+            else if (id === 3) {
+                whatsappLink = "https://wa.link/2vju4m";
+            }
+            // Enlace exclusivo para la Opción 4 (Manejo de nervios)
+            else if (id === 4) {
+                whatsappLink = "https://wa.link/8xg118";
+            }
+            // Enlace exclusivo para la Opción 5 (Preparación Integral)
+            else if (id === 5) {
+                whatsappLink = "https://wa.link/w58q85";
+            }
+            // Enlace exclusivo para la Opción 6 (Combos)
+            else if (id === 6) {
+                whatsappLink = "https://wa.link/uggity";
+            }
+
+            // Cambiar texto del botón si es la opción de combos (6)
+            const buttonText = id === 6 ? "👉 ¡Quiero armar mi paquete!" : "👉 ¡Quiero esta opción!";
+
+            container.innerHTML = `
+                <div class="bg-white rounded-3xl p-6 md:p-8 shadow-soft border-t-4 ${item.color} mb-6">
+                    <div class="text-4xl mb-4">${item.emoji}</div>
+                    <h2 class="text-2xl font-extrabold text-sese-blue mb-2">${item.title}</h2>
+                    <p class="text-slate-500 mb-8 pb-6 border-b border-slate-100">${item.desc}</p>
+                    
+                    <div class="space-y-6">
+                        ${item.content}
+                    </div>
+                </div>
+
+                <a href="${whatsappLink}" target="_blank" class="block w-full bg-sese-mustard hover:bg-yellow-500 text-sese-blue font-extrabold py-4 px-6 rounded-2xl text-center transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    ${buttonText} 
+                    <span class="block text-xs font-normal text-sese-blue/70 mt-1">Contactar a Sandra por WhatsApp</span>
+                </a>
+            `;
+            
+            showScreen('detail');
+        }
+    </script>
+</body>
+</html>
