@@ -1,387 +1,577 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Las 4 mejores estrategias para estudiar y comprender tu tesis</title>
+<meta property="og:title" content="Las 4 mejores estrategias para estudiar y comprender tu tesis antes de sustentar">
+<meta property="og:description" content="No memorices tu tesis. Aprende a contar su historia.">
+<meta property="og:image" content="https://raw.githubusercontent.com/terrysandrae-spec/4mejoresestrategias/main/portada.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Las 4 mejores estrategias para estudiar y comprender tu tesis antes de sustentar">
+<meta name="twitter:description" content="No memorices tu tesis. Aprende a contar su historia.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/terrysandrae-spec/4mejoresestrategias/main/portada.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#16324F;
+    --teal:#1B9C9C; --teal-dark:#0F7373; --teal-tint:#E1F3EC;
+    --sky:#3D93C4; --sky-dark:#256B94; --sky-tint:#E2F0F8;
+    --gold:#F0A222; --gold-dark:#B5730A; --gold-tint:#FBEECB;
+    --lav:#8672C9; --lav-dark:#6552A3; --lav-tint:#EDE6F8;
+    --green:#4E9B72; --green-dark:#357354; --green-tint:#E3F3EA;
+    --whatsapp:#25D366;
+    --paper:#FCFBF6;
+    --white:#FFFFFF;
+    --ink:#2C4A58;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;height:100%;}
+  body{font-family:'Quicksand',sans-serif;color:var(--ink);line-height:1.62;overflow:hidden;background:var(--paper);}
+  h1,h2,h3{font-family:'Fredoka',sans-serif;color:var(--navy);margin:0;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 26px;}
 
-<meta property="og:title" content="💼 Catálogo Interactivo: Preparación para tu Sustentación" />
-<meta property="og:description" content="Asegura una sustentación exitosa" />
-<meta property="og:image" content="https://soluciones.sustentacionexitosa.com/portada.png" />
-<meta property="og:url" content="https://soluciones.sustentacionexitosa.com" />
-<meta property="og:type" content="website" />
+  .progress{position:fixed;top:0;left:0;right:0;height:4px;background:rgba(0,0,0,.06);z-index:20;}
+  .progress-bar{height:100%;background:var(--teal);width:14.28%;transition:width .35s ease;}
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Así podemos apoyarte en tu preparación - SESE</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        sese: {
-                            blue: '#0d3857',
-                            teal: '#1ea2ad',
-                            mint: '#2de8d1',
-                            mustard: '#fcae00'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Nunito', 'sans-serif'],
-                        script: ['Caveat', 'cursive']
-                    },
-                    boxShadow: {
-                        'soft': '0 10px 25px -5px rgba(13, 56, 87, 0.1), 0 8px 10px -6px rgba(13, 56, 87, 0.1)',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .fade-in { animation: fadeIn 0.4s ease-out forwards; }
-        .slide-up { animation: slideUp 0.5s ease-out forwards; }
-        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-        @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  .stage{position:fixed;inset:0;top:4px;bottom:76px;background:var(--paper);}
+  .page{position:absolute;inset:0;display:none;overflow-y:auto;}
+  .page.active{display:block;animation:fadeIn .4s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
 
-        @keyframes blob {
-            0% { transform: translate(0px, 0px) scale(1); }
-            33% { transform: translate(30px, -50px) scale(1.1); }
-            66% { transform: translate(-20px, 20px) scale(0.9); }
-            100% { transform: translate(0px, 0px) scale(1); }
-        }
-        .animate-blob { animation: blob 7s infinite; }
-        .animation-delay-2000 { animation-delay: 2s; }
+  .page-header{padding:34px 26px 30px;color:#fff;position:relative;overflow:hidden;}
+  .page-header .wrap{display:flex;align-items:center;gap:18px;}
+  .header-icon{flex:0 0 auto;width:52px;height:52px;border-radius:16px;background:rgba(255,255,255,.22);
+    display:flex;align-items:center;justify-content:center;}
+  .header-eyebrow{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;
+    background:rgba(255,255,255,.25);padding:4px 12px;border-radius:999px;display:inline-block;margin-bottom:8px;}
+  .page-header h2{color:#fff;font-size:23px;font-weight:600;line-height:1.25;}
+  .pg-teal{background:linear-gradient(100deg,var(--teal) 0%,#22B3B0 100%);}
+  .pg-sky{background:linear-gradient(100deg,var(--sky) 0%,#57A9D6 100%);}
+  .pg-gold{background:linear-gradient(100deg,var(--gold) 0%,#F2B24A 100%);}
+  .pg-lav{background:linear-gradient(100deg,var(--lav) 0%,#9C8AD9 100%);}
+  .pg-green{background:linear-gradient(100deg,var(--green) 0%,#63AF83 100%);}
 
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+  .body-teal{--accent:var(--teal);--accent-dark:var(--teal-dark);--accent-tint:var(--teal-tint);--accent2:var(--gold);--accent2-dark:var(--gold-dark);}
+  .body-sky{--accent:var(--sky);--accent-dark:var(--sky-dark);--accent-tint:var(--sky-tint);--accent2:var(--navy);--accent2-dark:var(--navy);}
+  .body-gold{--accent:var(--gold);--accent-dark:var(--gold-dark);--accent-tint:var(--gold-tint);--accent2:var(--teal);--accent2-dark:var(--teal-dark);}
+  .body-lav{--accent:var(--lav);--accent-dark:var(--lav-dark);--accent-tint:var(--lav-tint);--accent2:var(--gold);--accent2-dark:var(--gold-dark);}
+  .body-green{--accent:var(--green);--accent-dark:var(--green-dark);--accent-tint:var(--green-tint);--accent2:var(--gold);--accent2-dark:var(--gold-dark);}
 
-        .bg-gradient-sese {
-            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
-        }
+  .page-body{padding:30px 0 60px;}
 
-        /* Selección de tarjetas */
-        .pick-card { transition: all .18s ease; cursor: pointer; }
-        .pick-card:active { transform: scale(0.98); }
-        .pick-card.selected {
-            border-color: #1ea2ad;
-            background: linear-gradient(180deg, #ffffff 0%, #f0fdfc 100%);
-            box-shadow: 0 8px 20px -6px rgba(30,162,173,0.35);
-        }
-        .pick-card .checkbox {
-            width: 22px; height: 22px; border-radius: 7px;
-            border: 2px solid #cbd5e1; flex-shrink: 0;
-            display: flex; align-items: center; justify-content: center;
-            transition: all .18s ease;
-        }
-        .pick-card.selected .checkbox {
-            background: #1ea2ad; border-color: #1ea2ad;
-        }
-        .pick-card.selected .checkbox svg { opacity: 1; transform: scale(1); }
-        .pick-card .checkbox svg { opacity: 0; transform: scale(0.5); transition: all .15s ease; }
+  .seal{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:2px solid var(--teal);
+    color:var(--teal-dark);font-weight:700;font-size:13px;padding:7px 16px;border-radius:999px;}
 
-        .price-pill {
-            font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 13px;
-            white-space: nowrap;
-        }
+  .pull-quote{text-align:center;font-family:'Fredoka',sans-serif;font-weight:500;font-size:19px;
+    color:var(--navy);line-height:1.5;padding:6px 18px;margin:28px auto;max-width:480px;position:relative;}
+  .pull-quote .mark-top,.pull-quote .mark-bottom{display:block;width:34px;height:3px;border-radius:2px;
+    background:var(--accent);margin:0 auto 14px;}
+  .pull-quote .mark-bottom{margin:14px auto 0;}
+  .signoff{text-align:right;font-family:'Fredoka',sans-serif;font-style:italic;font-weight:500;
+    color:var(--accent-dark);margin-top:26px;font-size:15px;}
+  .chip{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:999px;
+    font-family:'Fredoka',sans-serif;font-weight:500;font-size:14px;color:#fff;}
+  .chip .e{font-size:16px;}
+  .postit{max-width:420px;padding:20px 22px;border-radius:4px;font-family:'Fredoka',sans-serif;
+    font-weight:500;font-size:15.5px;color:var(--navy);position:relative;box-shadow:0 8px 18px rgba(0,0,0,.1);
+    margin:24px auto;}
+  .postit::before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-3deg);
+    width:56px;height:22px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.7);}
+  .postit .e{font-size:20px;margin-right:6px;}
+  .postit.tilt-l{transform:rotate(-2deg);}
+  .postit.tilt-r{transform:rotate(1.5deg);}
+  .lead-line{font-size:16.5px;margin-bottom:4px;}
+  .note-box{border-radius:14px;padding:18px 20px;font-size:15px;margin:20px 0;border-left:4px solid transparent;}
+  .closing-note{border-radius:16px;padding:20px 22px;margin-top:24px;font-size:15.5px;text-align:center;
+    font-family:'Fredoka',sans-serif;font-weight:500;color:#fff;}
 
-        /* Barra flotante de resumen */
-        #summary-bar {
-            position: sticky; bottom: 12px;
-            transform: translateY(140%);
-            transition: transform .28s ease;
-        }
-        #summary-bar.show { transform: translateY(0); }
+  /* PORTADA */
+  .cover-head{text-align:center;padding:60px 26px 10px;}
+  .cover-badge{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--navy);
+    font-weight:700;font-size:13.5px;padding:7px 18px 7px 8px;border-radius:999px;
+    border:1px solid rgba(0,0,0,.08);box-shadow:0 4px 12px rgba(0,0,0,.06);margin-bottom:26px;}
+  .cover-badge .mark{width:26px;height:26px;border-radius:50%;background:var(--teal);display:flex;
+    align-items:center;justify-content:center;flex:0 0 auto;}
+  .cover-head h1{font-size:29px;font-weight:600;line-height:1.32;max-width:600px;margin:0 auto 18px;color:var(--navy);}
+  .cover-rule{width:34px;height:3px;border-radius:2px;background:var(--gold);margin:0 auto 16px;}
+  .cover-head .subtitle{font-family:'Fredoka',sans-serif;font-weight:500;font-style:italic;font-size:16.5px;
+    color:var(--teal-dark);}
+  @media(max-width:640px){.cover-head h1{font-size:22px;}.cover-head .subtitle{font-size:14px;}}
 
-        .quick-chip {
-            transition: all .15s ease;
-        }
-        .quick-chip:active { transform: scale(0.96); }
-    </style>
+  .cover-list{max-width:520px;margin:16px auto 30px;display:flex;flex-direction:column;gap:12px;}
+  .cover-item{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid rgba(0,0,0,.08);
+    border-radius:14px;padding:14px 18px;box-shadow:0 2px 10px rgba(0,0,0,.04);text-align:left;}
+  .cover-item .num{flex:0 0 34px;width:34px;height:34px;border-radius:50%;color:#fff;display:flex;
+    align-items:center;justify-content:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:15px;}
+  .cover-item .txt{font-family:'Fredoka',sans-serif;font-weight:500;color:var(--navy);font-size:15px;flex:1;}
+  .cover-item .ic{flex:0 0 auto;display:flex;align-items:center;justify-content:center;}
+
+  .cover-body{padding:36px 26px 40px;text-align:center;}
+  .schema{display:flex;align-items:flex-start;justify-content:center;gap:0;max-width:600px;margin:0 auto 30px;flex-wrap:wrap;}
+  .schema-step{display:flex;flex-direction:column;align-items:center;width:110px;text-align:center;}
+  .schema-circle{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:19px;margin-bottom:10px;box-shadow:0 4px 10px rgba(0,0,0,.12);}
+  .schema-label{font-family:'Fredoka',sans-serif;font-weight:500;font-size:13px;color:var(--navy);line-height:1.3;}
+  .schema-line{flex:1;height:2px;background:repeating-linear-gradient(90deg,#C9C3AE 0 5px,transparent 5px 10px);margin-top:26px;min-width:20px;}
+  @media(max-width:640px){.schema-line{display:none;}.schema{gap:14px;}}
+
+  .start-btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;
+    font-family:'Fredoka',sans-serif;font-weight:600;font-size:16px;padding:15px 30px;border-radius:999px;
+    border:none;cursor:pointer;box-shadow:0 6px 16px rgba(22,50,79,.2);}
+  .start-btn:hover{background:#0F2338;}
+  .cover-seal{margin-top:20px;}
+
+  /* CARDS */
+  .strategy-card{background:var(--white);border-radius:22px;padding:30px 28px;box-shadow:0 4px 24px rgba(22,50,79,.07);
+    border:1px solid rgba(0,0,0,.04);}
+  @media(max-width:640px){.strategy-card{padding:22px 18px;}}
+  .strategy-card h3{font-size:14px;font-weight:700;color:var(--accent-dark);text-transform:uppercase;letter-spacing:.03em;margin:24px 0 12px;}
+  .strategy-card p{margin:0 0 12px;font-size:15.5px;}
+  .why-box{margin-top:22px;background:var(--accent-tint);border-radius:14px;padding:18px 20px;font-size:15px;
+    border-left:4px solid var(--accent2);}
+  .why-box b{color:var(--navy);}
+  .page-num{text-align:center;font-size:12.5px;color:var(--ink);opacity:.55;margin-top:24px;}
+
+  .steps{list-style:none;margin:0;padding:0;}
+  .steps li{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(0,0,0,.08);}
+  .steps li:last-child{border-bottom:none;}
+  .step-dot{flex:0 0 30px;height:30px;border-radius:50%;color:#fff;display:flex;
+    align-items:center;justify-content:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:14px;}
+  .step-text b{color:var(--navy);}
+
+  .chapter{border:1px solid rgba(0,0,0,.08);border-radius:14px;margin-bottom:12px;overflow:hidden;background:#fff;}
+  .chapter summary{cursor:pointer;list-style:none;padding:15px 18px;display:flex;align-items:center;gap:12px;
+    background:var(--accent-tint);font-family:'Fredoka',sans-serif;font-weight:500;color:var(--navy);font-size:15px;}
+  .chapter summary::-webkit-details-marker{display:none;}
+  .chap-badge{flex:0 0 26px;height:26px;border-radius:8px;background:var(--accent2);color:#fff;font-size:12.5px;
+    display:flex;align-items:center;justify-content:center;font-weight:700;}
+  .chapter summary .arrow{margin-left:auto;flex:0 0 auto;width:28px;height:28px;border-radius:50%;
+    background:rgba(255,255,255,.65);display:flex;align-items:center;justify-content:center;
+    font-size:13px;color:var(--navy);transition:transform .2s ease;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);}
+  .chapter[open] summary .arrow{transform:rotate(180deg);}
+  .chapter-body{padding:15px 18px 17px;}
+  .qa{margin-bottom:10px;}
+  .qa:last-child{margin-bottom:0;}
+  .qa .label{font-weight:700;color:var(--navy);font-size:13px;}
+  .qa .question{font-style:italic;color:var(--ink);font-size:14px;}
+  .info-card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:18px 20px 18px 18px;
+    margin-top:20px;display:flex;gap:14px;box-shadow:0 2px 10px rgba(0,0,0,.04);}
+  .info-card .icon-badge{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:flex;
+    align-items:center;justify-content:center;font-size:16px;}
+  .info-card .info-content{flex:1;}
+  .info-card .info-label{display:block;font-family:'Quicksand',sans-serif;font-weight:700;font-size:12px;
+    text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin-bottom:6px;}
+  .info-card p{margin:0;font-size:14.5px;color:var(--ink);}
+
+  .chapter-card{border:1px solid rgba(0,0,0,.08);border-radius:14px;overflow:hidden;background:#fff;
+    margin-top:22px;box-shadow:0 2px 10px rgba(0,0,0,.04);}
+  .chapter-card-head{display:flex;align-items:center;gap:12px;padding:15px 18px;background:#F7F5F0;
+    border-left:4px solid var(--gold);font-family:'Fredoka',sans-serif;font-weight:500;color:var(--navy);font-size:15px;}
+  .chapter-card-body{padding:16px 18px 18px;}
+  .chapter-card-body .qa{margin-bottom:12px;}
+  .chapter-card-body .qa:last-child{margin-bottom:0;}
+
+  .card-mock{max-width:400px;margin:24px auto 6px;background:#FFFEFA;border:2.5px dashed var(--gold);border-radius:14px;
+    padding:24px 22px;transform:rotate(-1.2deg);position:relative;box-shadow:0 6px 18px rgba(0,0,0,.06);}
+  .card-mock::before{content:"";position:absolute;top:-10px;left:28px;width:52px;height:20px;background:var(--teal);
+    opacity:.5;border-radius:2px;transform:rotate(-4deg);}
+  .card-mock .chap-label{font-family:'Fredoka',sans-serif;font-weight:600;color:var(--gold-dark);font-size:13.5px;
+    margin-bottom:12px;text-transform:uppercase;letter-spacing:.03em;}
+  .card-mock .item{margin-bottom:12px;}
+  .card-mock .item:last-child{margin-bottom:0;}
+  .card-mock .item .k{font-weight:700;color:var(--navy);font-size:13px;display:block;margin-bottom:2px;}
+  .card-mock .item .v{font-size:14.5px;color:var(--ink);}
+  .card-caption{text-align:center;font-size:13.5px;color:var(--ink);margin-top:14px;opacity:.75;}
+
+  .flow{display:flex;gap:10px;margin:22px 0;flex-wrap:wrap;}
+  .flow-step{flex:1;min-width:130px;background:#F7F5F0;border:1px solid rgba(0,0,0,.06);border-radius:14px;
+    padding:16px 12px;text-align:center;}
+  .flow-step .fn{width:32px;height:32px;border-radius:50%;color:#fff;display:flex;
+    align-items:center;justify-content:center;margin:0 auto 9px;font-family:'Fredoka',sans-serif;font-weight:600;}
+  .flow-step .ft{font-family:'Fredoka',sans-serif;font-weight:500;color:var(--navy);font-size:14.5px;margin-bottom:4px;}
+  .flow-step .fd{font-size:12.5px;color:var(--ink);}
+  .flow-arrow{display:flex;align-items:center;color:var(--gold-dark);font-size:18px;}
+  @media(max-width:640px){.flow{flex-direction:column;}.flow-arrow{transform:rotate(90deg);justify-content:center;margin:-6px 0;}}
+  .chat{margin:22px 0 6px;display:flex;flex-direction:column;gap:10px;}
+  .bubble{max-width:82%;padding:12px 16px;border-radius:14px;font-size:14px;background:#fff;
+    border:1px solid rgba(0,0,0,.08);}
+  .bubble.q{align-self:flex-start;background:#F1EFE8;border-bottom-left-radius:4px;}
+  .bubble.a{align-self:flex-end;color:var(--ink);border-bottom-right-radius:4px;border-left:4px solid var(--gold);}
+  .bubble .who{display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px;color:var(--ink);opacity:.6;}
+  .bubble.a .who{opacity:1;}
+  .traps{display:flex;flex-direction:column;gap:10px;margin:20px 0;}
+  .trap{background:#F7F5F0;border-radius:12px;padding:12px 16px;font-size:14px;border-left:4px solid var(--gold);}
+
+  .cierre-inner{text-align:center;max-width:560px;margin:0 auto;padding-top:8px;}
+  .cierre-inner .lede{font-family:'Fredoka',sans-serif;font-weight:500;font-size:19px;line-height:1.5;margin-bottom:22px;}
+  .cierre-inner .lede b{color:var(--gold-dark);}
+  .cierre-inner p.method{font-size:15.5px;margin-bottom:26px;}
+  .cierre-inner .cta-btn{margin-top:8px;}
+  .secondary-link{display:block;margin-top:16px;font-size:13.5px;color:var(--teal-dark);text-decoration:underline;
+    text-underline-offset:2px;}
+  .secondary-link:hover{color:var(--teal);}
+  .cta-btn{display:inline-flex;align-items:center;gap:10px;background:var(--whatsapp);color:#fff;
+    font-family:'Fredoka',sans-serif;font-weight:600;font-size:16.5px;padding:15px 30px;border-radius:999px;
+    text-decoration:none;box-shadow:0 6px 16px rgba(37,211,102,.32);}
+  .cta-btn:hover{background:#1FB558;}
+  .cierre-foot{margin-top:28px;font-size:12.5px;color:var(--ink);opacity:.6;}
+
+  .navbar{position:fixed;left:0;right:0;bottom:0;height:76px;background:#fff;border-top:1px solid rgba(0,0,0,.08);
+    display:flex;align-items:center;justify-content:center;gap:20px;z-index:10;padding:0 20px;}
+  .nav-btn{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 18px;border-radius:999px;
+    border:1.5px solid rgba(0,0,0,.12);background:#fff;cursor:pointer;color:var(--navy);font-family:'Quicksand',sans-serif;
+    font-weight:700;font-size:14px;transition:opacity .2s,background .2s;}
+  .nav-btn:hover:not(:disabled){background:#F5F3EC;}
+  .nav-btn:disabled{opacity:.3;cursor:default;}
+  .nav-btn.next{background:var(--navy);color:#fff;border-color:var(--navy);}
+  .nav-btn.next:hover:not(:disabled){background:#0F2338;}
+  .dots{position:relative;display:flex;align-items:center;gap:14px;padding:0 4px;}
+  .dots::before{content:"";position:absolute;left:5px;right:5px;top:50%;height:2px;
+    background:repeating-linear-gradient(90deg,var(--teal) 0 4px,transparent 4px 9px);transform:translateY(-50%);z-index:0;}
+  .dot{width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--teal);cursor:pointer;
+    position:relative;z-index:1;padding:0;transition:background .2s,transform .2s;}
+  .dot.done{background:var(--teal);}
+  .dot.active{background:var(--gold);border-color:var(--gold);transform:scale(1.3);}
+  @media(max-width:520px){.dots{display:none;}.navbar{justify-content:space-between;}}
+</style>
 </head>
-<body class="bg-gradient-sese min-h-screen text-slate-800 antialiased selection:bg-sese-teal selection:text-white">
+<body>
 
-    <div id="app-container" class="max-w-md mx-auto p-4 md:p-6 pb-6 relative min-h-screen flex flex-col">
+<div class="progress"><div class="progress-bar" id="progressBar"></div></div>
 
-        <!-- PANTALLA 1: INICIO -->
-        <div id="screen-home" class="fade-in flex-1 flex flex-col justify-center relative">
-            <div class="absolute top-0 left-0 w-32 h-32 bg-sese-mint/40 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob"></div>
-            <div class="absolute top-0 right-0 w-32 h-32 bg-sese-mustard/30 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob animation-delay-2000"></div>
+<div class="stage">
 
-            <div class="text-center mb-6 relative z-10">
-                <span class="inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-white text-sese-teal font-bold text-sm mb-4 tracking-wide uppercase shadow-sm border border-sese-teal/20">
-                    <span class="text-sese-mustard">✨</span> Método SESE®
-                </span>
-                <h1 class="text-3xl md:text-4xl font-extrabold text-sese-blue leading-tight mb-3">
-                    Así podemos apoyarte en tu preparación
-                </h1>
-                <p class="text-slate-500 text-sm md:text-base px-2">Elige el camino correcto para asegurar una sustentación exitosa.</p>
-            </div>
-
-            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-soft border-t-4 border-sese-teal relative z-10 slide-up overflow-hidden">
-                <div class="absolute -top-2 left-4 text-sese-mint/20 text-7xl font-serif leading-none">"</div>
-
-                <p class="font-script text-2xl md:text-3xl text-sese-blue leading-relaxed text-center mb-2 relative z-10 mt-4">
-                    Llegar hasta la etapa de sustentación ya es un logro enorme — ahora toca prepararte para vivirla con la seguridad que tu investigación merece.
-                </p>
-                <p class="text-center text-[11px] font-bold text-sese-teal/80 uppercase tracking-wide mb-6">— Sandra</p>
-
-                <div class="bg-slate-50 rounded-2xl p-5 mb-6 border border-slate-100">
-                    <p class="text-slate-600 text-center text-sm leading-relaxed mb-5">
-                        Y ahora viene una etapa muy importante: <strong>prepararte para presentar con tranquilidad y responder con seguridad</strong> cuando llegue el momento.
-                    </p>
-                    <div class="flex items-center justify-center gap-2 mb-1">
-                        <span class="inline-flex items-center gap-1.5 bg-white px-2.5 py-1 rounded-full border border-slate-200 text-[10px] font-bold text-slate-500">🎓 Método SESE®</span>
-                        <span class="inline-flex items-center gap-1.5 bg-white px-2.5 py-1 rounded-full border border-slate-200 text-[10px] font-bold text-slate-500">🧑‍🏫 100% personalizado</span>
-                    </div>
-
-                    <p class="text-xs text-center text-slate-400 uppercase tracking-wider font-bold mb-3">Tenemos dos formas de apoyarte</p>
-                    <div class="grid grid-cols-2 gap-3">
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-sese-teal/10 flex flex-col items-center text-center gap-1">
-                            <span class="text-2xl">🧑‍🏫</span>
-                            <span class="text-xs font-bold text-sese-blue">Servicios personalizados</span>
-                        </div>
-                        <div class="bg-white p-4 rounded-xl shadow-sm border border-sese-mustard/20 flex flex-col items-center text-center gap-1">
-                            <span class="text-2xl">📚</span>
-                            <span class="text-xs font-bold text-sese-blue">Guías en PDF</span>
-                        </div>
-                    </div>
-                </div>
-
-                <p class="font-bold text-sese-teal text-center mb-6 text-sm md:text-base">
-                    Revisa las opciones, elige una o varias, y arma tu propia preparación. 👇
-                </p>
-
-                <button onclick="showScreen('select')" class="w-full bg-sese-mustard hover:bg-yellow-500 text-sese-blue font-extrabold py-4 px-6 rounded-2xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex justify-center items-center gap-2">
-                    Ver opciones de preparación
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                </button>
-            </div>
-        </div>
-
-        <!-- PANTALLA 2: SELECCIÓN DE RECURSOS -->
-        <div id="screen-select" class="hidden fade-in pb-4">
-
-            <div class="flex justify-between items-center mb-6">
-                <button onclick="showScreen('home')" class="flex items-center text-slate-500 hover:text-sese-blue transition font-semibold text-sm">
-                    <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-                    Volver al inicio
-                </button>
-                <div class="bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm border border-sese-teal/20 text-xs font-bold text-sese-blue flex items-center gap-1.5">
-                    <span class="text-sese-teal">✨</span> Eureka - Tesis con Sandra
-                </div>
-            </div>
-
-            <div class="mb-5">
-                <h2 class="text-2xl font-extrabold text-sese-blue leading-tight">Elige cómo quieres prepararte</h2>
-                <p class="text-slate-600 mt-2 text-sm leading-relaxed">
-                    Tenemos <strong>servicios personalizados</strong> (hechos a la medida de tu investigación) y <strong>guías en PDF</strong> (para que apliques tú mismo, a tu ritmo). Se complementan — puedes elegir una, varias, o combinar ambos tipos.
-                </p>
-            </div>
-
-            <!-- Diagnóstico gratuito -->
-            <a href="https://testpreguntas.sustentacionexitosa.com" target="_blank" class="mb-6 block bg-gradient-to-br from-sese-blue to-[#0a2a42] p-4 rounded-2xl shadow-lg transform hover:-translate-y-0.5 transition-all duration-300 border-2 border-sese-mustard relative overflow-hidden group">
-                <div class="absolute -right-8 -top-8 w-28 h-28 bg-sese-teal/20 rounded-full blur-3xl group-hover:bg-sese-teal/40 transition duration-700"></div>
-                <div class="flex items-center gap-3 relative z-10">
-                    <div class="text-3xl">⏱️</div>
-                    <div class="flex-1">
-                        <div class="inline-block px-2 py-0.5 bg-sese-mustard/20 text-sese-mustard text-[9px] font-extrabold rounded-md mb-1 uppercase tracking-wider border border-sese-mustard/30">
-                            Gratis · 3 min
-                        </div>
-                        <p class="text-white font-bold text-sm leading-tight">¿No sabes por dónde empezar? Haz el diagnóstico y descubre qué tan preparado estás.</p>
-                    </div>
-                    <svg class="w-5 h-5 text-sese-mustard shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                </div>
-            </a>
-
-            <!-- Accesos rápidos -->
-            <div class="flex gap-2 mb-6 overflow-x-auto pb-1">
-                <button onclick="quickPick('services','all')" class="quick-chip shrink-0 text-xs font-extrabold bg-white border-2 border-sese-blue/20 text-sese-blue px-3 py-2 rounded-full shadow-sm">🚀 Preparación integral (los 4 servicios) · S/650</button>
-                <button onclick="quickPick('guides','all')" class="quick-chip shrink-0 text-xs font-extrabold bg-white border-2 border-sese-mustard/40 text-sese-blue px-3 py-2 rounded-full shadow-sm">📦 Las 4 guías · S/50</button>
-            </div>
-
-            <!-- SECCIÓN A: SERVICIOS PERSONALIZADOS -->
-            <div class="mb-3 flex items-center justify-between">
-                <h3 class="font-extrabold text-sese-blue text-lg flex items-center gap-2">
-                    <span class="bg-sese-blue text-white p-1.5 rounded-lg text-sm">🧑‍🏫</span> Servicios personalizados
-                </h3>
-                <span class="text-[11px] font-bold text-slate-400">S/200 c/u</span>
-            </div>
-            <p class="text-xs text-slate-500 mb-3 leading-relaxed">Hechos a la medida de tu propia investigación. Trabajamos contigo directamente.</p>
-
-            <div id="services-list" class="space-y-3 mb-2"></div>
-
-            <p class="text-[11px] text-slate-400 text-center mb-6 leading-relaxed">
-                2 servicios: <strong class="text-slate-500">S/350</strong> · 3 servicios: <strong class="text-slate-500">S/500</strong> · los 4: <strong class="text-slate-500">S/650</strong>
-            </p>
-
-            <!-- SECCIÓN B: GUÍAS EN PDF -->
-            <div class="mb-3 flex items-center justify-between">
-                <h3 class="font-extrabold text-sese-blue text-lg flex items-center gap-2">
-                    <span class="bg-sese-teal text-white p-1.5 rounded-lg text-sm">📚</span> Guías en PDF
-                </h3>
-                <span class="text-[11px] font-bold text-slate-400">S/20 c/u</span>
-            </div>
-            <p class="text-xs text-slate-500 mb-3 leading-relaxed">Recursos digitales de autoaprendizaje, para revisar cuantas veces necesites.</p>
-
-            <div id="guides-list" class="space-y-3 mb-2"></div>
-
-            <p class="text-[11px] text-slate-400 text-center mb-6 leading-relaxed">
-                Llévate <strong class="text-slate-500">las 4 guías por S/50</strong> en vez de S/80
-            </p>
-
-            <div class="bg-white/70 border border-slate-200 rounded-2xl p-4 flex items-start gap-3 mb-4">
-                <span class="text-lg shrink-0">💳</span>
-                <p class="text-[11px] text-slate-500 leading-relaxed">
-                    <strong class="text-slate-600">Facilidad de pago:</strong> puedes registrarte con un solo pago, o fraccionarlo en <strong class="text-slate-600">2 cuotas</strong> (50% para iniciar el servicio y el saldo según lo coordine administración contigo).
-                </p>
-            </div>
-
-            <div class="h-2"></div>
-        </div>
+  <div class="page active" data-page="0">
+    <div class="cover-head">
+      <span class="cover-badge"><span class="mark"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 4 3 8l9 4 9-4-9-4Z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg></span>Eureka · Tesis con Sandra</span>
+      <h1>Las 4 mejores estrategias para estudiar y comprender tu tesis antes de sustentar</h1>
+      <span class="cover-rule"></span>
+      <p class="subtitle">No memorices tu tesis. Aprende a contar su historia.</p>
     </div>
-
-    <!-- BARRA DE RESUMEN FLOTANTE -->
-    <div id="summary-bar" class="fixed bottom-4 left-0 right-0 px-4 z-50">
-        <div class="max-w-md mx-auto bg-sese-blue rounded-2xl shadow-2xl p-4 flex items-center gap-3">
-            <div class="flex-1 min-w-0">
-                <p id="summary-count" class="text-white/70 text-[11px] font-bold uppercase tracking-wide">0 seleccionados</p>
-                <p id="summary-total" class="text-white font-extrabold text-lg leading-tight">S/0</p>
-                <p id="summary-savings" class="text-sese-mint text-[11px] font-bold hidden"></p>
-            </div>
-            <a id="summary-cta" href="#" target="_blank" class="shrink-0 bg-sese-mustard hover:bg-yellow-400 text-sese-blue font-extrabold text-sm py-3 px-4 rounded-xl shadow-md transition-all flex items-center gap-1.5">
-                <svg class="w-4 h-4" viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.637.86 5.08 2.317 7.06L4 29l7.14-2.278A11.93 11.93 0 0 0 16 27c6.628 0 12-5.373 12-12S22.629 3 16.001 3zm.001 21.6a9.57 9.57 0 0 1-4.887-1.34l-.35-.207-4.24 1.352 1.38-4.135-.228-.36A9.56 9.56 0 0 1 6.4 15c0-5.294 4.307-9.6 9.6-9.6 5.294 0 9.6 4.306 9.6 9.6 0 5.294-4.306 9.6-9.598 9.6zm5.264-7.19c-.288-.144-1.703-.84-1.967-.936-.264-.096-.456-.144-.648.144-.192.288-.744.936-.912 1.128-.168.192-.336.216-.624.072-.288-.144-1.216-.448-2.316-1.428-.856-.763-1.434-1.706-1.602-1.994-.168-.288-.018-.444.126-.588.13-.129.288-.336.432-.504.144-.168.192-.288.288-.48.096-.192.048-.36-.024-.504-.072-.144-.648-1.562-.888-2.14-.234-.562-.472-.486-.648-.495l-.552-.01c-.192 0-.504.072-.768.36-.264.288-1.008.984-1.008 2.4s1.032 2.784 1.176 2.976c.144.192 2.03 3.1 4.92 4.347.688.297 1.224.474 1.642.606.69.22 1.318.189 1.815.115.554-.083 1.703-.696 1.943-1.368.24-.672.24-1.248.168-1.368-.072-.12-.264-.192-.552-.336z"/></svg>
-                Quiero empezar
-            </a>
-        </div>
+    <div class="cover-body">
+      <div class="cover-list">
+        <div class="cover-item"><span class="num" style="background:var(--teal);">1</span><span class="txt">El Hilo de tu Historia</span><span class="ic" style="font-size:22px;">🧵</span></div>
+        <div class="cover-item"><span class="num" style="background:var(--gold);">2</span><span class="txt">El Mapa Inverso</span><span class="ic" style="font-size:22px;">🧭</span></div>
+        <div class="cover-item"><span class="num" style="background:var(--navy);">3</span><span class="txt">La Ficha de Bolsillo</span><span class="ic" style="font-size:22px;">📇</span></div>
+        <div class="cover-item"><span class="num" style="background:var(--teal-dark);">4</span><span class="txt">La Pregunta Trampa</span><span class="ic" style="font-size:22px;">❓</span></div>
+      </div>
+      <button class="start-btn" onclick="goTo(1)">Comenzar <span aria-hidden="true">→</span></button>
+      <div class="cover-seal"><span class="seal">Asegura una sustentación exitosa ✨</span></div>
     </div>
+  </div>
 
-    <script>
-        const WHATSAPP_NUMBER = "51950021678";
+  <div class="page" data-page="1">
+    <div class="page-header pg-teal">
+      <div class="wrap">
+        <div class="header-icon" style="background:#fff;font-size:26px;">✉️</div>
+        <div><span class="header-eyebrow" style="background:#fff;color:var(--teal-dark);">Antes de empezar</span><h2>Un mensaje para ti</h2></div>
+      </div>
+    </div>
+    <div class="page-body body-teal">
+      <div class="wrap">
+        <div class="strategy-card">
+          <p>Sé que ahora mismo tienes mil cosas encima. Tu tesis, tu trabajo, tu familia, tus responsabilidades de siempre — y en medio de todo eso, la fecha de tu sustentación que se acerca.</p>
+          <p>Y cuando por fin te sientas a estudiar, pasa lo mismo de siempre: abres tu tesis, empiezas a leer... y mientras más lees, más abrumado te sientes. Terminas la página y sientes que no te queda nada.</p>
 
-        const services = [
-            { id: "sesion", emoji: "🎥", title: "Sesión personalizada de preparación", desc: "60 minutos vía Zoom con un consultor especializado: qué decir en cada etapa de tu presentación, desde el saludo inicial hasta el cierre, según tus propias diapositivas.", price: 200 },
-            { id: "balotario", emoji: "🎤", title: "Balotario personalizado", desc: "15 preguntas con sus respuestas, elaboradas a partir de tu propia investigación (Word o PDF), para practicar escenarios similares a los que te puede plantear el jurado.", price: 200 },
-            { id: "diapositivas", emoji: "📊", title: "Diapositivas personalizadas", desc: "Diseñamos tu presentación en PowerPoint tomando como base tu investigación, para que presentes con mayor claridad y profesionalismo.", price: 200 },
-            { id: "guion", emoji: "📝", title: "Guión personalizado de sustentación", desc: "Paso a paso, palabra por palabra, lo que vas a decir en tu sustentación según tus diapositivas. Lo recibes en Word o PDF, listo para ensayar.", price: 200 },
-        ];
+          <div class="pull-quote">
+            <span class="mark-top"></span>
+            No es que no puedas o no seas capaz. Es que nadie te enseñó cómo estudiarla — ni por dónde empezar, ni cómo hacer que se te quede.
+            <span class="mark-bottom"></span>
+          </div>
 
-        const guides = [
-            { id: "g_preguntas", emoji: "❓", title: "100 preguntas populares en la sustentación y cómo responderlas", desc: "Las preguntas que con más frecuencia hacen los jurados, cada una con una estructura de respuesta que puedes adaptar a tu investigación.", price: 20 },
-            { id: "g_quedecir", emoji: "🗣️", title: "Qué decir en tu sustentación: modelos de inicio a fin", desc: "Estructura de guion para tu presentación ante el jurado, de principio a fin, fácil de adaptar a tu propia investigación.", price: 20 },
-            { id: "g_estres", emoji: "😌", title: "Cómo liberarte del estrés y la ansiedad por la sustentación", desc: "Estrategias prácticas para controlar los nervios antes y durante tu sustentación y vivir ese momento con más confianza.", price: 20 },
-            { id: "g_nosabe", emoji: "🧠", title: "Qué hacer y decir si no sabes la respuesta en tu sustentación", desc: "Frases y estrategias para no quedarte en blanco y responder con seguridad ante una pregunta inesperada.", price: 20 },
-        ];
+          <p>Tampoco se trata de recitar lo que escribiste, como en un examen. Se trata de contar la historia de tu investigación: por qué nació, para qué la hiciste, y cómo se conecta cada parte con la siguiente.</p>
+          <p>Por eso preparé estas 4 estrategias. No para que memorices más, sino para que sepas por dónde empezar, avances según el tiempo que tengas, y llegues a tu sustentación sabiendo que estás listo.</p>
+        </div>
+        <div class="page-num">Página 2 de 7</div>
+      </div>
+    </div>
+  </div>
 
-        const selected = { services: new Set(), guides: new Set() };
+  <div class="page" data-page="2">
+    <div class="page-header pg-teal">
+      <div class="wrap">
+        <div class="header-icon" style="background:#fff;font-size:26px;">🧵</div>
+        <div><span class="header-eyebrow" style="background:#fff;color:var(--teal-dark);">Estrategia 1 · Punto de partida</span><h2>El Hilo de tu Historia</h2></div>
+      </div>
+    </div>
+    <div class="page-body body-teal">
+      <div class="wrap">
+        <div class="strategy-card">
+          <p>Tu tesis no es un conjunto de capítulos sueltos que hay que memorizar uno por uno. Es una historia con un hilo conductor: nace de un problema (el porqué), persigue un objetivo (el para qué), y cada capítulo que sigue es consecuencia del anterior. Cuando comprendes ese hilo, dejas de estudiar partes sueltas y empiezas a entender una historia completa — y una historia no se memoriza, se comprende.</p>
+          <h3>Cómo hacerlo</h3>
+          <ul class="steps">
+            <li><div class="step-dot" style="background:var(--accent);">1</div><div class="step-text"><b>Empieza por el porqué y el para qué.</b> Antes de estudiar a fondo cualquier capítulo, pregúntate: "¿por qué nació esta investigación?" y "¿para qué la hice?". Esa es la semilla de todo lo demás.</div></li>
+            <li><div class="step-dot" style="background:var(--accent2);">2</div><div class="step-text"><b>Sigue el hilo, no estudies partes sueltas.</b> La introducción y el marco teórico explican el problema y lo que ya se conoce sobre las variables o categorías relacionadas; la metodología es la forma que elegiste para estudiarlo; los resultados responden a tu objetivo; y las conclusiones cierran la historia. Ningún capítulo existe aislado.</div></li>
+            <li><div class="step-dot" style="background:var(--accent);">3</div><div class="step-text"><b>Distribuye según el tiempo que tengas, no en partes iguales.</b> No todos los tesistas tienen los mismos días antes de sustentar. Si tienes poco tiempo, asegura primero el hilo completo, y con el tiempo que te quede, profundiza en las partes más complejas.</div></li>
+            <li><div class="step-dot" style="background:var(--accent2);">4</div><div class="step-text"><b>Lee por partes, marca solo lo esencial.</b> Avanza en partes pequeñas y marca solo las 2 o 3 ideas más importantes, no todo el texto.</div></li>
+            <li><div class="step-dot" style="background:var(--accent);">5</div><div class="step-text"><b>Cuéntalo, no lo repitas.</b> Sin mirar el texto, cuéntalo con tus propias palabras: "esto pasó, por esto, y llevó a esto otro". Si te trabas, vuelve solo a esa parte.</div></li>
+          </ul>
+          <div class="info-card">
+            <div class="icon-badge" style="background:var(--teal);color:#fff;">💡</div>
+            <div class="info-content">
+              <span class="info-label">Por qué funciona</span>
+              <p>Cuando comprendes el hilo completo de tu investigación, cada capítulo deja de ser información suelta y se convierte en parte de una historia que ya entiendes. Así es más difícil que te descoloques si el jurado te pregunta algo que no esperabas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-num">Página 3 de 7 — Estrategia 1 de 4</div>
+      </div>
+    </div>
+  </div>
 
-        function checkIcon() {
-            return `<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>`;
-        }
+  <div class="page" data-page="3">
+    <div class="page-header pg-teal">
+      <div class="wrap">
+        <div class="header-icon" style="background:#fff;font-size:26px;">🧭</div>
+        <div><span class="header-eyebrow" style="background:#fff;color:var(--teal-dark);">Estrategia 2 · Comprensión profunda</span><h2>El Mapa Inverso</h2></div>
+      </div>
+    </div>
+    <div class="page-body body-teal">
+      <div class="wrap">
+        <div class="strategy-card">
+          <p>En vez de mapear tu tesis por lo que dice cada capítulo, la mapeas por las <b>decisiones que tomaste</b>. Esas decisiones son justamente lo que el jurado pregunta. Toca cada capítulo para ver su pregunta correspondiente.</p>
 
-        function renderList(containerId, items, type) {
-            const container = document.getElementById(containerId);
-            container.innerHTML = "";
-            items.forEach(item => {
-                const card = document.createElement("div");
-                card.className = "pick-card bg-white p-4 rounded-2xl shadow-sm border-2 border-slate-100 flex gap-3 items-start";
-                card.dataset.id = item.id;
-                card.innerHTML = `
-                    <div class="checkbox mt-0.5">${checkIcon()}</div>
-                    <div class="text-xl shrink-0 mt-0.5">${item.emoji}</div>
-                    <div class="flex-1 min-w-0">
-                        <div class="flex justify-between items-start gap-2">
-                            <p class="font-bold text-slate-800 text-sm leading-snug">${item.title}</p>
-                            <span class="price-pill text-sese-blue shrink-0">S/${item.price}</span>
-                        </div>
-                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">${item.desc}</p>
-                    </div>
-                `;
-                card.addEventListener("click", () => toggleItem(type, item.id, card));
-                container.appendChild(card);
-            });
-        }
+          <details class="chapter">
+            <summary style="background:#F7F5F0;border-left:4px solid var(--gold);"><span class="chap-badge" style="background:var(--navy);">I</span>El Problema <span class="arrow">▾</span></summary>
+            <div class="chapter-body">
+              <div class="qa"><span class="label">Realidad problemática →</span> <span class="question">¿Por qué este problema es relevante investigarlo justo ahora, en tu contexto?</span></div>
+              <div class="qa"><span class="label">Formulación del problema →</span> <span class="question">¿Por qué formulaste tu pregunta de investigación así y no de otra forma?</span></div>
+              <div class="qa"><span class="label">Justificación →</span> <span class="question">¿A quién beneficia tu investigación y de qué manera?</span></div>
+              <div class="qa"><span class="label">Objetivos →</span> <span class="question">¿Por qué elegiste estos objetivos específicos y no otros?</span></div>
+            </div>
+          </details>
+          <details class="chapter">
+            <summary style="background:#F7F5F0;border-left:4px solid var(--teal);"><span class="chap-badge" style="background:var(--navy);">II</span>Marco Teórico <span class="arrow">▾</span></summary>
+            <div class="chapter-body">
+              <div class="qa"><span class="label">Antecedentes →</span> <span class="question">¿Por qué elegiste estos estudios previos como antecedentes y no otros?</span></div>
+              <div class="qa"><span class="label">Bases teóricas →</span> <span class="question">¿Por qué elegiste esta teoría o a estos autores para explicar tu variable?</span></div>
+              <div class="qa"><span class="label">Hipótesis (si aplica) →</span> <span class="question">¿Por qué planteaste esta hipótesis y no una alternativa?</span></div>
+            </div>
+          </details>
+          <details class="chapter">
+            <summary style="background:#F7F5F0;border-left:4px solid var(--gold);"><span class="chap-badge" style="background:var(--navy);">III</span>Metodología <span class="arrow">▾</span></summary>
+            <div class="chapter-body">
+              <div class="qa"><span class="label">Tipo y diseño →</span> <span class="question">¿Por qué elegiste este tipo y diseño de investigación y no otro?</span></div>
+              <div class="qa"><span class="label">Población y muestra →</span> <span class="question">¿Por qué tu muestra fue de ese tamaño y de ese tipo?</span></div>
+              <div class="qa"><span class="label">Técnica e instrumento →</span> <span class="question">¿Por qué elegiste este instrumento y cómo garantizaste su confiabilidad?</span></div>
+            </div>
+          </details>
+          <details class="chapter">
+            <summary style="background:#F7F5F0;border-left:4px solid var(--teal);"><span class="chap-badge" style="background:var(--navy);">IV</span>Resultados <span class="arrow">▾</span></summary>
+            <div class="chapter-body">
+              <div class="qa"><span class="label">Resultados descriptivos →</span> <span class="question">¿Qué significa este resultado en términos simples, más allá del número?</span></div>
+              <div class="qa"><span class="label">Resultados inferenciales (si aplica) →</span> <span class="question">¿Qué implica este resultado para tu hipótesis?</span></div>
+            </div>
+          </details>
+          <details class="chapter">
+            <summary style="background:#F7F5F0;border-left:4px solid var(--navy);"><span class="chap-badge" style="background:var(--navy);">V</span>Discusión y Conclusiones <span class="arrow">▾</span></summary>
+            <div class="chapter-body">
+              <div class="qa"><span class="label">Discusión →</span> <span class="question">¿Tu resultado coincide o difiere de estudios previos? ¿A qué lo atribuyes?</span></div>
+              <div class="qa"><span class="label">Conclusiones →</span> <span class="question">¿Qué aporta tu investigación, en una frase?</span></div>
+              <div class="qa"><span class="label">Recomendaciones →</span> <span class="question">¿Qué le recomendarías a alguien que quiera continuar tu línea de investigación?</span></div>
+            </div>
+          </details>
 
-        function toggleItem(type, id, card) {
-            const set = selected[type];
-            if (set.has(id)) { set.delete(id); card.classList.remove("selected"); }
-            else { set.add(id); card.classList.add("selected"); }
-            updateSummary();
-        }
+          <div class="info-card">
+            <div class="icon-badge" style="background:var(--gold);color:#fff;">💬</div>
+            <div class="info-content">
+              <span class="info-label">Ejemplo aplicado</span>
+              <p>Si tu metodología dice "se utilizó un diseño no experimental, de corte transversal", tu mapa inverso no repite esa frase. Anota la razón real: <i>"Elegí este diseño porque no iba a manipular ninguna variable, solo medirlas tal como ocurren, y porque recogí los datos en un solo momento, no a lo largo del tiempo."</i></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="icon-badge" style="background:var(--teal);color:#fff;">💡</div>
+            <div class="info-content">
+              <span class="info-label">Por qué funciona</span>
+              <p>El jurado casi nunca pregunta "¿qué dice tu tesis?" — pregunta "¿por qué lo hiciste así?". Si estudias solo el contenido, te quedas en blanco. Si estudias las decisiones, respondes con seguridad.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-num">Página 4 de 7 — Estrategia 2 de 4</div>
+      </div>
+    </div>
+  </div>
 
-        function quickPick(type, mode) {
-            const set = selected[type];
-            const items = type === "services" ? services : guides;
-            const allSelected = items.every(i => set.has(i.id));
-            items.forEach(i => allSelected ? set.delete(i.id) : set.add(i.id));
-            renderList(type === "services" ? "services-list" : "guides-list", items, type);
-            items.forEach(i => {
-                if (set.has(i.id)) {
-                    document.querySelector(`[data-id="${i.id}"]`).classList.add("selected");
-                }
-            });
-            updateSummary();
-        }
+  <div class="page" data-page="4">
+    <div class="page-header pg-teal">
+      <div class="wrap">
+        <div class="header-icon" style="background:#fff;font-size:26px;">📇</div>
+        <div><span class="header-eyebrow" style="background:#fff;color:var(--teal-dark);">Estrategia 3 · Repaso con poco tiempo</span><h2>La Ficha de Bolsillo</h2></div>
+      </div>
+    </div>
+    <div class="page-body body-teal">
+      <div class="wrap">
+        <div class="strategy-card">
+          <p>Sé que no tienes tiempo de releer tu tesis completa cinco veces. Esta técnica te da algo que sí puedes repasar en minutos, cuantas veces quieras, incluso si te queda poco tiempo para el día de tu sustentación: tus propias fichas resumen, capítulo por capítulo.</p>
+          <h3>Cómo hacerlo</h3>
+          <p>Por cada capítulo, usando lo que ya respondiste en tu Mapa Inverso, escribe una ficha con solo 3 datos: la idea en una frase, la razón, y un dato o cifra clave que lo respalde.</p>
 
-        function servicesPrice(n) {
-            if (n === 0) return 0;
-            if (n === 1) return 200;
-            if (n === 2) return 350;
-            if (n === 3) return 500;
-            return 650;
-        }
+          <div class="card-mock">
+            <div class="chap-label">Capítulo IV · Resultados</div>
+            <div class="item"><span class="k">Idea en una frase</span><span class="v">"Encontré que existe una relación significativa entre el uso de redes sociales y el rendimiento académico de los estudiantes."</span></div>
+            <div class="item"><span class="k">La razón</span><span class="v">"Este resultado responde directamente a mi objetivo general, que buscaba determinar si existía relación entre ambas variables."</span></div>
+            <div class="item"><span class="k">Dato clave</span><span class="v">"El coeficiente de correlación fue de 0.62, con un nivel de significancia de 0.00."</span></div>
+          </div>
+          <p class="card-caption">Así de corta debe verse cada ficha: lista para repasar en menos de un minuto.</p>
 
-        function guidesPrice(n) {
-            if (n === 0) return 0;
-            if (n === 4) return 50;
-            return n * 20;
-        }
+          <div class="info-card">
+            <div class="icon-badge" style="background:var(--teal);color:#fff;">💡</div>
+            <div class="info-content">
+              <span class="info-label">Por qué funciona</span>
+              <p>Te da control sobre tu tiempo, que es justo lo que más te falta ahora. Y te da algo concreto en qué apoyarte si te pones nervioso — no es memorizar un guion, es tener a la mano tus propias ideas, ya ordenadas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-num">Página 5 de 7 — Estrategia 3 de 4</div>
+      </div>
+    </div>
+  </div>
 
-        function updateSummary() {
-            const sN = selected.services.size;
-            const gN = selected.guides.size;
-            const total = servicesPrice(sN) + guidesPrice(gN);
-            const normalTotal = sN * 200 + gN * 20;
-            const savings = normalTotal - total;
-            const count = sN + gN;
+  <div class="page" data-page="5">
+    <div class="page-header pg-teal">
+      <div class="wrap">
+        <div class="header-icon" style="background:#fff;font-size:26px;">❓</div>
+        <div><span class="header-eyebrow" style="background:#fff;color:var(--teal-dark);">Estrategia 4 · Ante lo inesperado</span><h2>La Pregunta Trampa</h2></div>
+      </div>
+    </div>
+    <div class="page-body body-teal">
+      <div class="wrap">
+        <div class="strategy-card">
+          <p>La técnica que marca la diferencia entre "estudié mi tesis" y "estoy listo para defenderla": anticipar la pregunta que el jurado suele hacer y que <b>no está escrita en tu tesis</b>, y saber cómo responderla sin bloquearte.</p>
 
-            const bar = document.getElementById("summary-bar");
-            const countEl = document.getElementById("summary-count");
-            const totalEl = document.getElementById("summary-total");
-            const savingsEl = document.getElementById("summary-savings");
-            const cta = document.getElementById("summary-cta");
+          <h3>Preguntas trampa comunes</h3>
+          <div class="traps">
+            <div class="trap" style="border-left-color:var(--gold);">Si usaste una muestra pequeña: <i>"¿Por qué tu muestra fue de ese tamaño y no mayor?"</i></div>
+            <div class="trap" style="border-left-color:var(--teal);">Si tu metodología fue no experimental: <i>"¿Por qué no elegiste un diseño experimental?"</i></div>
+            <div class="trap" style="border-left-color:var(--navy);">Si tus resultados no coinciden con estudios previos: <i>"¿A qué atribuyes que tu resultado sea diferente al de otros autores?"</i></div>
+          </div>
 
-            if (count === 0) {
-                bar.classList.remove("show");
-                return;
-            }
-            bar.classList.add("show");
-            countEl.textContent = `${count} seleccionado${count > 1 ? "s" : ""}`;
-            totalEl.textContent = `S/${total}`;
+          <h3>Cómo responder sin bloquearte</h3>
+          <div class="flow">
+            <div class="flow-step"><div class="fn" style="background:var(--gold);">1</div><div class="ft">Reconoce</div><div class="fd">repite o parafrasea brevemente la pregunta</div></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><div class="fn" style="background:var(--teal);">2</div><div class="ft">Conecta</div><div class="fd">respóndela con lo que sí hiciste</div></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><div class="fn" style="background:var(--navy);">3</div><div class="ft">Justifica</div><div class="fd">cierra con el "por qué", aunque sea breve</div></div>
+          </div>
 
-            if (savings > 0) {
-                savingsEl.textContent = `✓ Ahorras S/${savings}`;
-                savingsEl.classList.remove("hidden");
-            } else {
-                savingsEl.classList.add("hidden");
-            }
+          <div class="chapter-card" style="margin-top:22px;">
+            <div class="chapter-card-head" style="background:var(--teal);border-left:none;color:#fff;">💬 Ejemplo aplicado</div>
+            <div class="chapter-card-body">
+              <div class="chat" style="margin:0;">
+                <div class="bubble q"><span class="who">Jurado</span>¿Por qué no elegiste un diseño experimental?</div>
+                <div class="bubble a" style="border-left-color:var(--gold);"><span class="who" style="color:var(--gold-dark);">Tú · Reconoce</span>Entiendo su pregunta: por qué no utilicé un diseño experimental.</div>
+                <div class="bubble a" style="border-left-color:var(--teal);"><span class="who" style="color:var(--teal-dark);">Tú · Conecta</span>Elegí un diseño no experimental porque mi objetivo era medir las variables tal como ocurren naturalmente, sin manipularlas.</div>
+                <div class="bubble a" style="border-left-color:var(--navy);"><span class="who" style="color:var(--navy);">Tú · Justifica</span>Un diseño experimental hubiera implicado manipular variables, lo cual no correspondía a mi objetivo de investigación.</div>
+              </div>
+            </div>
+          </div>
 
-            const names = [
-                ...[...selected.services].map(id => services.find(s => s.id === id).title),
-                ...[...selected.guides].map(id => guides.find(g => g.id === id).title),
-            ];
-            const message = `Hola Sandra, quiero empezar mi preparación con:\n- ${names.join("\n- ")}\n\nTotal: S/${total}\n\n¿Cómo continúo con el registro?`;
-            cta.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-        }
+          <div class="info-card">
+            <div class="icon-badge" style="background:var(--teal);color:#fff;">💡</div>
+            <div class="info-content">
+              <span class="info-label">Por qué funciona</span>
+              <p>Los jurados de tesis no buscan una respuesta única y "correcta". Buscan ver si puedes pensar sobre tu propia investigación, aunque estés nervioso. Con esta fórmula, ganas los segundos que necesitas para pensar, sin quedarte en blanco.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-num">Página 6 de 7 — Estrategia 4 de 4</div>
+      </div>
+    </div>
+  </div>
 
-        renderList("services-list", services, "services");
-        renderList("guides-list", guides, "guides");
+  <div class="page" data-page="6">
+    <div class="page-header pg-teal">
+      <div class="wrap">
+        <div class="header-icon" style="background:#fff;font-size:26px;">✅</div>
+        <div><span class="header-eyebrow" style="background:#fff;color:var(--teal-dark);">Para cerrar</span><h2>Estás más listo de lo que crees</h2></div>
+      </div>
+    </div>
+    <div class="page-body body-teal">
+      <div class="wrap">
+        <div class="strategy-card cierre-inner">
+          <p class="lede">Recuerda que todo depende de ti. La tesis es importante, pero <b>el protagonista eres tú.</b> Así que vamos con todo y por todo.</p>
 
-        function showScreen(screenId) {
-            document.getElementById("screen-home").classList.add("hidden");
-            document.getElementById("screen-select").classList.add("hidden");
-            document.getElementById(`screen-${screenId}`).classList.remove("hidden");
-            window.scrollTo(0, 0);
-        }
-    </script>
+          <div class="info-card" style="text-align:left;margin-top:24px;">
+            <div class="icon-badge" style="background:var(--gold);color:#fff;">🎯</div>
+            <div class="info-content">
+              <span class="info-label">¿Quieres estar preparado para todo en tu sustentación?</span>
+              <p>Estamos para apoyarte con nuestro método exclusivo <b>SESE</b> — nuestro Sistema Estratégico para Asegurar una Sustentación Exitosa.</p>
+            </div>
+          </div>
+
+          <a class="cta-btn" href="https://wa.link/iiolik" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M17.3 6.6A7.6 7.6 0 0 0 6.2 16.3L5 20l3.8-1.2a7.6 7.6 0 0 0 3.6.9h0a7.6 7.6 0 0 0 4.9-13.1Z" stroke="#fff" stroke-width="1.4" fill="none"/><path d="M9.6 9.3c.15-.35.3-.36.45-.36h.35c.12 0 .28 0 .4.32.15.36.5 1.24.55 1.33.05.1.08.2.02.33-.06.13-.09.2-.18.31-.1.11-.2.25-.28.33-.1.1-.2.2-.09.4.12.2.5.9 1.1 1.44.75.7 1.4.9 1.6 1 .2.1.32.09.44-.05.13-.14.5-.58.63-.79.13-.2.26-.17.44-.1.18.07 1.14.55 1.34.65.2.1.33.15.38.23.05.09.05.5-.12.98-.16.48-.95.94-1.3.98-.35.04-.7.17-2.36-.5-2-.8-3.24-2.72-3.34-2.85-.1-.13-.8-1.08-.8-2.05 0-.98.5-1.45.68-1.65Z" fill="#fff"/></svg>
+            Comunícate con nosotros
+          </a>
+          <a class="secondary-link" href="https://soluciones.sustentacionexitosa.com" target="_blank" rel="noopener">¿Prefieres ver todas las opciones primero? Mira nuestro catálogo aquí</a>
+          <div class="cierre-foot">Eureka · Tesis con Sandra — Asegura una sustentación exitosa ✨</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="navbar">
+  <button class="nav-btn" id="prevBtn">← Atrás</button>
+  <div class="dots" id="dots"></div>
+  <button class="nav-btn next" id="nextBtn">Siguiente →</button>
+</div>
+
+<script>
+  const pages = Array.from(document.querySelectorAll('.page'));
+  const dotsEl = document.getElementById('dots');
+  const progressBar = document.getElementById('progressBar');
+  let current = 0;
+
+  pages.forEach((p, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'dot';
+    dot.setAttribute('aria-label', 'Ir a la página ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsEl.appendChild(dot);
+  });
+  const dots = Array.from(dotsEl.children);
+
+  function render(){
+    pages.forEach((p, i) => p.classList.toggle('active', i === current));
+    dots.forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    document.getElementById('prevBtn').disabled = current === 0;
+    const nextBtn = document.getElementById('nextBtn');
+    nextBtn.disabled = current === pages.length - 1;
+    nextBtn.style.visibility = current === pages.length - 1 ? 'hidden' : 'visible';
+    progressBar.style.width = ((current + 1) / pages.length * 100) + '%';
+    pages[current].scrollTop = 0;
+  }
+  function goTo(i){
+    current = Math.max(0, Math.min(pages.length - 1, i));
+    render();
+  }
+  document.getElementById('prevBtn').addEventListener('click', () => goTo(current - 1));
+  document.getElementById('nextBtn').addEventListener('click', () => goTo(current + 1));
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'ArrowRight') goTo(current + 1);
+    if(e.key === 'ArrowLeft') goTo(current - 1);
+  });
+
+  let touchX = null;
+  document.addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; });
+  document.addEventListener('touchend', (e) => {
+    if(touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    if(dx > 60) goTo(current - 1);
+    if(dx < -60) goTo(current + 1);
+    touchX = null;
+  });
+
+  render();
+</script>
 </body>
 </html>
