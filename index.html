@@ -12,7 +12,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Así podemos apoyarte en tu preparación - SESE</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -27,7 +27,8 @@
                     },
                     fontFamily: {
                         sans: ['Nunito', 'sans-serif'],
-                        script: ['Caveat', 'cursive']
+                        script: ['Caveat', 'cursive'],
+                        baloo: ['Baloo 2', 'sans-serif']
                     },
                     boxShadow: {
                         'soft': '0 10px 25px -5px rgba(13, 56, 87, 0.1), 0 8px 10px -6px rgba(13, 56, 87, 0.1)',
@@ -111,7 +112,7 @@
                 <span class="inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-white text-sese-teal font-bold text-sm mb-4 tracking-wide uppercase shadow-sm border border-sese-teal/20">
                     <span class="text-sese-mustard">✨</span> Método SESE®
                 </span>
-                <h1 class="text-3xl md:text-4xl font-extrabold text-sese-blue leading-tight mb-3">
+                <h1 class="font-baloo text-3xl md:text-4xl font-extrabold text-sese-blue leading-tight mb-3">
                     Así podemos apoyarte en tu preparación
                 </h1>
                 <p class="text-slate-500 text-sm md:text-base px-2">Elige el camino correcto para asegurar una sustentación exitosa.</p>
@@ -120,21 +121,35 @@
             <div class="bg-white rounded-3xl p-6 md:p-8 shadow-soft border-t-4 border-sese-teal relative z-10 slide-up overflow-hidden">
                 <div class="absolute -top-2 left-4 text-sese-mint/20 text-7xl font-serif leading-none">"</div>
 
-                <p class="font-script text-2xl md:text-3xl text-sese-blue leading-relaxed text-center mb-2 relative z-10 mt-4">
-                    Llegar hasta la etapa de sustentación ya es un logro enorme — ahora toca prepararte para vivirla con la seguridad que tu investigación merece.
+                <p class="text-slate-700 text-center text-[15px] leading-relaxed mb-4 relative z-10 mt-2">
+                    El <strong class="text-sese-blue">Método SESE®</strong> es integral: te acompañamos en <strong>todo</strong> lo que necesitas para tu sustentación.
                 </p>
-                <p class="text-center text-[11px] font-bold text-sese-teal/80 uppercase tracking-wide mb-6">— Sandra</p>
+
+                <div class="space-y-2 mb-4">
+                    <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm">
+                        <span class="text-xl shrink-0">🗣️</span>
+                        <span class="text-sm font-bold text-sese-blue">Qué vas a decir</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm">
+                        <span class="text-xl shrink-0">❓</span>
+                        <span class="text-sm font-bold text-sese-blue">Las preguntas del jurado</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm">
+                        <span class="text-xl shrink-0">📊</span>
+                        <span class="text-sm font-bold text-sese-blue">Tus diapositivas</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm">
+                        <span class="text-xl shrink-0">🧠</span>
+                        <span class="text-sm font-bold text-sese-blue">La estrategia</span>
+                    </div>
+                </div>
 
                 <div class="bg-slate-50 rounded-2xl p-5 mb-6 border border-slate-100">
-                    <p class="text-slate-600 text-center text-sm leading-relaxed mb-5">
-                        Y ahora viene una etapa muy importante: <strong>prepararte para presentar con tranquilidad y responder con seguridad</strong> cuando llegue el momento.
-                    </p>
-                    <div class="flex items-center justify-center gap-2 mb-1">
+                    <div class="flex items-center justify-center gap-2 mb-4">
                         <span class="inline-flex items-center gap-1.5 bg-white px-2.5 py-1 rounded-full border border-slate-200 text-[10px] font-bold text-slate-500">🎓 Método SESE®</span>
-                        <span class="inline-flex items-center gap-1.5 bg-white px-2.5 py-1 rounded-full border border-slate-200 text-[10px] font-bold text-slate-500">🧑‍🏫 100% personalizado</span>
                     </div>
 
-                    <p class="text-xs text-center text-slate-400 uppercase tracking-wider font-bold mb-3">Tenemos dos formas de apoyarte</p>
+                    <p class="text-xs text-center text-slate-400 uppercase tracking-wider font-bold mb-3">4 formas de apoyarte</p>
                     <div class="grid grid-cols-2 gap-3">
                         <div class="bg-white p-4 rounded-xl shadow-sm border border-sese-teal/10 flex flex-col items-center text-center gap-1">
                             <span class="text-2xl">🧑‍🏫</span>
@@ -143,6 +158,14 @@
                         <div class="bg-white p-4 rounded-xl shadow-sm border border-sese-mustard/20 flex flex-col items-center text-center gap-1">
                             <span class="text-2xl">📚</span>
                             <span class="text-xs font-bold text-sese-blue">Guías en PDF</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-sese-mint/30 flex flex-col items-center text-center gap-1">
+                            <span class="text-2xl">🎯</span>
+                            <span class="text-xs font-bold text-sese-blue">App Interactiva</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 flex flex-col items-center text-center gap-1">
+                            <span class="text-2xl">🎁</span>
+                            <span class="text-xs font-bold text-sese-blue">Recursos gratuitos</span>
                         </div>
                     </div>
                 </div>
@@ -174,29 +197,25 @@
             <div class="mb-5">
                 <h2 class="text-2xl font-extrabold text-sese-blue leading-tight">Elige cómo quieres prepararte</h2>
                 <p class="text-slate-600 mt-2 text-sm leading-relaxed">
-                    Tenemos <strong>servicios personalizados</strong> (hechos a la medida de tu investigación) y <strong>guías en PDF</strong> (para que apliques tú mismo, a tu ritmo). Se complementan — puedes elegir una, varias, o combinar ambos tipos.
+                    Tenemos <strong>servicios personalizados</strong> (hechos a la medida de tu investigación), <strong>guías en PDF</strong> (para que apliques tú mismo, a tu ritmo) y una <strong>app interactiva</strong> para practicar. Se complementan — puedes elegir uno, varios, o combinarlos.
                 </p>
             </div>
-
-            <!-- Diagnóstico gratuito -->
-            <a href="https://testpreguntas.sustentacionexitosa.com" target="_blank" class="mb-6 block bg-gradient-to-br from-sese-blue to-[#0a2a42] p-4 rounded-2xl shadow-lg transform hover:-translate-y-0.5 transition-all duration-300 border-2 border-sese-mustard relative overflow-hidden group">
-                <div class="absolute -right-8 -top-8 w-28 h-28 bg-sese-teal/20 rounded-full blur-3xl group-hover:bg-sese-teal/40 transition duration-700"></div>
-                <div class="flex items-center gap-3 relative z-10">
-                    <div class="text-3xl">⏱️</div>
-                    <div class="flex-1">
-                        <div class="inline-block px-2 py-0.5 bg-sese-mustard/20 text-sese-mustard text-[9px] font-extrabold rounded-md mb-1 uppercase tracking-wider border border-sese-mustard/30">
-                            Gratis · 3 min
-                        </div>
-                        <p class="text-white font-bold text-sm leading-tight">¿No sabes por dónde empezar? Haz el diagnóstico y descubre qué tan preparado estás.</p>
-                    </div>
-                    <svg class="w-5 h-5 text-sese-mustard shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                </div>
-            </a>
 
             <!-- Accesos rápidos -->
             <div class="flex gap-2 mb-6 overflow-x-auto pb-1">
                 <button onclick="quickPick('services','all')" class="quick-chip shrink-0 text-xs font-extrabold bg-white border-2 border-sese-blue/20 text-sese-blue px-3 py-2 rounded-full shadow-sm">🚀 Preparación integral (los 4 servicios) · S/650</button>
                 <button onclick="quickPick('guides','all')" class="quick-chip shrink-0 text-xs font-extrabold bg-white border-2 border-sese-mustard/40 text-sese-blue px-3 py-2 rounded-full shadow-sm">📦 Las 4 guías · S/50</button>
+            </div>
+
+            <!-- Instrucción de uso -->
+            <div class="mb-6 flex items-center gap-3 bg-sese-mustard/10 border-2 border-dashed border-sese-mustard/40 rounded-2xl p-4">
+                <div class="relative shrink-0">
+                    <div class="w-7 h-7 rounded-lg border-2 border-sese-blue/40 bg-white"></div>
+                    <span class="absolute -bottom-2 -right-2 text-lg animate-bounce">👆</span>
+                </div>
+                <p class="text-xs font-bold text-sese-blue leading-snug">
+                    Marca el cuadrado de cada opción que te interese y genera tu presupuesto al instante.
+                </p>
             </div>
 
             <!-- SECCIÓN A: SERVICIOS PERSONALIZADOS -->
@@ -229,11 +248,40 @@
                 Llévate <strong class="text-slate-500">las 4 guías por S/50</strong> en vez de S/80
             </p>
 
-            <div class="bg-white/70 border border-slate-200 rounded-2xl p-4 flex items-start gap-3 mb-4">
+            <!-- SECCIÓN C: APP INTERACTIVA -->
+            <div class="mb-3 flex items-center justify-between">
+                <h3 class="font-extrabold text-sese-blue text-lg flex items-center gap-2">
+                    <span class="bg-sese-mustard text-sese-blue p-1.5 rounded-lg text-sm">🎯</span> App Interactiva
+                </h3>
+                <span class="text-[11px] font-bold text-slate-400">S/30</span>
+            </div>
+            <p class="text-xs text-slate-500 mb-3 leading-relaxed">Para practicar por tu cuenta, cuantas veces quieras, antes del día de tu sustentación.</p>
+
+            <div id="app-list" class="space-y-3 mb-2"></div>
+
+            <div class="bg-white/70 border border-slate-200 rounded-2xl p-4 flex items-start gap-3 mb-6">
                 <span class="text-lg shrink-0">💳</span>
                 <p class="text-[11px] text-slate-500 leading-relaxed">
-                    <strong class="text-slate-600">Facilidad de pago:</strong> puedes registrarte con un solo pago, o fraccionarlo en <strong class="text-slate-600">2 cuotas</strong> (50% para iniciar el servicio y el saldo según lo coordine administración contigo).
+                    <strong class="text-slate-600">Facilidad de pago:</strong> puedes registrarte con un solo pago, o fraccionarlo en <strong class="text-slate-600">2 cuotas</strong> (50% para iniciar el servicio y el saldo según lo coordine administración contigo). Válido solamente para los servicios personalizados.
                 </p>
+            </div>
+
+            <!-- RECURSOS GRATUITOS -->
+            <div class="border-t border-dashed border-slate-200 pt-6 mb-4">
+                <p class="text-xs text-center text-slate-400 uppercase tracking-wider font-bold mb-1">🎁 Recursos gratuitos</p>
+                <p class="text-[11px] text-slate-400 text-center mb-4">Para que empieces a prepararte hoy mismo, sin costo.</p>
+                <div class="space-y-2">
+                    <a href="https://3preguntas.sustentacionexitosa.com" target="_blank" class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm hover:border-sese-teal/40 transition-colors">
+                        <span class="text-xl shrink-0">🎯</span>
+                        <span class="flex-1 text-xs font-bold text-slate-600 leading-snug">3 Preguntas Clave con CLARA</span>
+                        <span class="text-[10px] font-extrabold text-sese-teal shrink-0">GRATIS →</span>
+                    </a>
+                    <a href="https://4estrategias.sustentacionexitosa.com" target="_blank" class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm hover:border-sese-teal/40 transition-colors">
+                        <span class="text-xl shrink-0">📖</span>
+                        <span class="flex-1 text-xs font-bold text-slate-600 leading-snug">Las 4 mejores estrategias para estudiar y comprender tu tesis antes de sustentar</span>
+                        <span class="text-[10px] font-extrabold text-sese-teal shrink-0">GRATIS →</span>
+                    </a>
+                </div>
             </div>
 
             <div class="h-2"></div>
@@ -272,7 +320,11 @@
             { id: "g_nosabe", emoji: "🧠", title: "Qué hacer y decir si no sabes la respuesta en tu sustentación", desc: "Frases y estrategias para no quedarte en blanco y responder con seguridad ante una pregunta inesperada.", price: 20 },
         ];
 
-        const selected = { services: new Set(), guides: new Set() };
+        const appItems = [
+            { id: "clara", emoji: "🎯", title: "CLARA — Entrenadora de Preguntas del Jurado", desc: "App interactiva con Modo Estudio y Modo Simulacro (temporizador de 90 segundos + autoevaluación), para practicar tus respuestas cuantas veces quieras.", price: 30 },
+        ];
+
+        const selected = { services: new Set(), guides: new Set(), app: new Set() };
 
         function checkIcon() {
             return `<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>`;
@@ -339,10 +391,12 @@
         function updateSummary() {
             const sN = selected.services.size;
             const gN = selected.guides.size;
-            const total = servicesPrice(sN) + guidesPrice(gN);
-            const normalTotal = sN * 200 + gN * 20;
+            const aN = selected.app.size;
+            const appTotal = [...selected.app].reduce((sum, id) => sum + appItems.find(a => a.id === id).price, 0);
+            const total = servicesPrice(sN) + guidesPrice(gN) + appTotal;
+            const normalTotal = sN * 200 + gN * 20 + appTotal;
             const savings = normalTotal - total;
-            const count = sN + gN;
+            const count = sN + gN + aN;
 
             const bar = document.getElementById("summary-bar");
             const countEl = document.getElementById("summary-count");
@@ -368,6 +422,7 @@
             const names = [
                 ...[...selected.services].map(id => services.find(s => s.id === id).title),
                 ...[...selected.guides].map(id => guides.find(g => g.id === id).title),
+                ...[...selected.app].map(id => appItems.find(a => a.id === id).title),
             ];
             const message = `Hola Sandra, quiero empezar mi preparación con:\n- ${names.join("\n- ")}\n\nTotal: S/${total}\n\n¿Cómo continúo con el registro?`;
             cta.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -375,6 +430,7 @@
 
         renderList("services-list", services, "services");
         renderList("guides-list", guides, "guides");
+        renderList("app-list", appItems, "app");
 
         function showScreen(screenId) {
             document.getElementById("screen-home").classList.add("hidden");
